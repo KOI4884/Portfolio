@@ -1,23 +1,46 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>João Gustavo | Blue Team & Infra</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>João Gustavo da Silva | Infraestrutura, Sysadmin & Blue Team</title>
+  <meta name="description"
+    content="Portfólio técnico de João Gustavo da Silva — Analista de Infraestrutura Jr, Sysadmin (Windows Server, Linux, Active Directory, Virtualização) e Cibersegurança (Blue Team)." />
+  <meta name="author" content="João Gustavo da Silva" />
 
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
+  <!-- Open Graph (melhora a prévia ao compartilhar no LinkedIn/WhatsApp) -->
+  <meta property="og:title" content="João Gustavo da Silva | Infraestrutura, Sysadmin & Blue Team" />
+  <meta property="og:description"
+    content="Administração de Sistemas (Windows Server/Linux), Virtualização (Hyper-V/Proxmox), Redes (Cisco/FortiGate) e Observabilidade (Zabbix/Grafana)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://koi4884.github.io/Portfolio/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body>
 
-  <nav class="navbar">
+<body>
+  <nav class="navbar" aria-label="Navegação principal">
     <div class="nav-content">
       <a href="#inicio" class="logo">KOI<span>4884</span></a>
-      <div class="nav-links">
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Abrir menu de navegação"
+        aria-expanded="false" aria-controls="nav-links">
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <div class="nav-links" id="nav-links">
         <a href="#sobre">Sobre</a>
+        <a href="#experiencia">Experiência</a>
         <a href="#formacao">Formação</a>
-        <a href="#competencias">Competências</a>
+        <a href="#competencias">Stack</a>
         <a href="#projetos">Projetos</a>
         <a href="#badges">Certificações</a>
       </div>
@@ -26,286 +49,426 @@
 
   <header class="hero" id="inicio">
     <div class="hero-container">
-      <img src="images/avatar.jpg" alt="João Gustavo" class="avatar" />
+      <img src="images/avatar.jpg" alt="Foto de perfil de João Gustavo da Silva" class="avatar" width="150"
+        height="150" />
       <h1>João Gustavo da Silva</h1>
-      <h2 class="subtitle">Infraestrutura de Redes | Blue Team & Defesa Cibernética</h2>
+      <p class="subtitle">Analista de Infraestrutura Jr | Sysadmin & Blue Team</p>
       <p class="hero-description">
-        Construindo infraestruturas seguras e resilientes. Focado em proteger ativos críticos e garantir alta disponibilidade.
+        Sustentação de servidores Windows e Linux, virtualização, redes corporativas e defesa cibernética com foco em
+        alta disponibilidade, observabilidade e arquitetura segura.
       </p>
       <div class="hero-buttons">
-        <a href="#projetos" class="btn btn-primary"><i class="fas fa-code"></i> Ver Projetos</a>
-        <a href="https://github.com/KOI4884" target="_blank" class="btn btn-outline"><i class="fab fa-github"></i> GitHub</a>
+        <a href="#projetos" class="btn btn-primary">
+          <i class="fas fa-server" aria-hidden="true"></i> Ver Projetos
+        </a>
+        <a href="https://www.linkedin.com/in/joaogustavodasilva/" target="_blank" rel="noopener noreferrer"
+          class="btn btn-outline">
+          <i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn
+        </a>
+        <a href="https://github.com/KOI4884" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+          <i class="fab fa-github" aria-hidden="true"></i> GitHub
+        </a>
+        <a href="https://www.credly.com/users/joaogustavodasilva/badges/credly" target="_blank"
+          rel="noopener noreferrer" class="btn btn-outline">
+          <i class="fas fa-certificate" aria-hidden="true"></i> Credly
+        </a>
       </div>
     </div>
   </header>
 
-  <section id="sobre" class="section-container">
-    <div class="section-header">
-      <h2><i class="fas fa-user-shield"></i> Sobre Mim</h2>
-      <div class="line"></div>
-    </div>
-
-    <div class="about-content">
-      <div class="about-text">
-        <p>
-          Tenho 19 anos e sou apaixonado por tecnologia de base. Iniciei minha jornada como Técnico em Redes de Computadores pelo SENAI e hoje atuo como Estagiário de TI na Tecnoflon, enquanto curso <strong>Segurança Cibernética no SENAI São Caetano do Sul (Cyber & IA)</strong>.
-        </p>
-        <p>
-          Como profissional focado em <strong>Blue Team</strong> e <strong>Infraestrutura Segura</strong>, combino minha base técnica sólida com a disciplina de normas internacionais de defesa. Mantenho um <strong>Homelab ativo</strong> (com Proxmox e hardware robusto) onde simulo cenários reais de ataque e defesa, configuro firewalls e orquestro redes complexas.
-        </p>
-        <p>
-          Meu objetivo principal é atuar na proteção de redes corporativas implementando arquiteturas Zero Trust e metodologias de observabilidade contínua.
-        </p>
+  <main>
+    <section id="sobre" class="section-container reveal">
+      <div class="section-header">
+        <h2><i class="fas fa-user-shield" aria-hidden="true"></i> Sobre Mim</h2>
+        <div class="line"></div>
       </div>
-    </div>
-  </section>
-  
-<section id="formacao" class="section-container">
-    <div class="section-header">
-      <h2><i class="fas fa-graduation-cap"></i> Trajetória Acadêmica</h2>
-      <div class="line"></div>
-    </div>
 
-    <div class="education-card current">
-      <div class="badge-status">Cursando</div>
-      <div class="education-info">
-        <h3>Ensino Superior, Segurança Cibernética</h3>
-        <p class="institution">SENAI São Caetano do Sul – Cyber e IA</p>
-        <p class="date">Jan de 2026 – Dez de 2027</p>
-      </div>
-      
-      <ul class="course-details">
-        <li><strong>Sistemas Operacionais:</strong> Administração Unix/Windows, permissões e políticas de segurança.</li>
-        <li><strong>Automação:</strong> Scripts Bash e PowerShell para automação administrativa.</li>
-        <li><strong>Lógica de Programação:</strong> Foco em Python e C aplicados à segurança e redes.</li>
-        <li><strong>IoT & OT:</strong> Estruturação de redes industriais e protocolos de comunicação seguros.</li>
-        <li><strong>Enumeração de Rede:</strong> Descoberta de ativos, varredura de portas e serviços.</li>
-        <li><strong>Metodologias Ágeis:</strong> Levantamento de requisitos e documentação de infraestrutura.</li>
-      </ul>
-    </div>
-
-    <div class="education-card">
-      <div class="education-info">
-        <h3>Técnico em Redes de Computadores</h3>
-        <p class="institution">SENAI São Caetano do Sul – Cyber e IA</p>
-        <p class="date">Jan de 2024 – Dez de 2025</p>
-      </div>
-      
-      <div class="skills-mini-grid">
-        <div class="skill-group">
-          <h4><i class="fas fa-network-wired"></i> Infra & Redes</h4>
-          <ul>
-            <li>Cisco Switching & Routing (VLAN, Protocolos Dinâmicos, Subnetting, VLSM)</li>
-            <li>Configuração de Switches e Roteadores Cisco (Packet Tracer)</li>
-            <li>Clipagem de Cabos, Testes InterVLAN e Tabela MAC</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h4><i class="fas fa-server"></i> Sistemas & Segurança</h4>
-          <ul>
-            <li>Windows Server, Active Directory (AD) e GPO</li>
-            <li>Terminal Linux e Sistemas Operacionais</li>
-            <li>Segurança com pfSense e Virtualização de Ambientes</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h4><i class="fas fa-cloud"></i> Cloud Computing</h4>
-          <ul>
-            <li>Amazon Web Services (AWS): EC2, VPC e S3</li>
-            <li>Gestão e escalabilidade de ambientes em nuvem</li>
-          </ul>
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+            Profissional de TI focado em <strong>Administração de Sistemas (Sysadmin)</strong>,
+            <strong>Sustentação de Infraestrutura</strong> e <strong>Cibersegurança (Blue Team)</strong>. Técnico em
+            Redes de Computadores concluído pelo SENAI e graduando em <strong>Segurança Cibernética na Faculdade SENAI
+              de Tecnologia (São Caetano do Sul)</strong>.
+          </p>
+          <p>
+            Atuo diretamente na operação de ambientes corporativos — gerenciando servidores Windows Server, identidades
+            e políticas no Active Directory, virtualização, conectividade e monitoramento proativo. Em paralelo,
+            mantenho um <strong>Homelab dedicado em Proxmox VE</strong> com containers Docker, firewall dedicado,
+            túneis VPN e observabilidade contínua para validar arquiteturas e rotinas de hardening antes de aplicá-las
+            em produção.
+          </p>
+          <p>
+            Meu objetivo é contribuir em times de Infraestrutura, Sysadmin, NOC ou SOC, unindo disciplina operacional,
+            automação e defesa em profundidade para manter serviços críticos seguros e disponíveis.
+          </p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="competencias" class="section-container">
-    <div class="section-header">
-      <h2><i class="fas fa-server"></i> Stack & Competências</h2>
-      <div class="line"></div>
-    </div>
-
-    <div class="skills-grid">
-      <div class="skill-card">
-        <i class="fas fa-shield-halved skill-icon"></i>
-        <h3>Segurança & Blue Team</h3>
-        <p>Zero Trust Architecture, Hardening de Servidores, Análise de Vulnerabilidades, Firewall Policies (Fortinet/PfSense).</p>
+    <section id="experiencia" class="section-container reveal">
+      <div class="section-header">
+        <h2><i class="fas fa-briefcase" aria-hidden="true"></i> Experiência Profissional</h2>
+        <div class="line"></div>
       </div>
 
-      <div class="skill-card">
-        <i class="fas fa-network-wired skill-icon"></i>
-        <h3>Infraestrutura & Redes</h3>
-        <p>Cisco Hierarchical Design, Virtualização (Proxmox/Hyper-V), Segmentação de VLANs, Observabilidade (Zabbix/Grafana).</p>
+      <article class="education-card current">
+        <div class="card-top">
+          <div class="education-info">
+            <h3>Estagiário de TI — Infraestrutura, Redes & Suporte</h3>
+            <p class="institution">Tecnoflon — Indústria e Comércio Ltda. (Diadema, SP)</p>
+            <p class="date">Mar de 2025 – Atual</p>
+          </div>
+          <span class="badge-status">Atual</span>
+        </div>
+
+        <ul class="course-details">
+          <li><strong>Windows Server & Active Directory:</strong> Administração de contas, grupos, permissões NTFS
+            e políticas de segurança (GPOs) seguindo o princípio do menor privilégio.</li>
+          <li><strong>Virtualização & Containers:</strong> Apoio na administração de máquinas virtuais (Hyper-V) e
+            implantação de serviços containerizados em Docker (como GLPI).</li>
+          <li><strong>Observabilidade (NOC):</strong> Implantação e monitoramento proativo de servidores, links e
+            ativos de rede via Zabbix para prevenção de indisponibilidade.</li>
+          <li><strong>Redes & Perímetro:</strong> Suporte em switches gerenciáveis, conectividade LAN/WAN, regras
+            de firewall e segurança de endpoints.</li>
+          <li><strong>Suporte N1/N2 & ITSM:</strong> Diagnóstico de incidentes, padronização de estações,
+            documentação operacional e gestão de chamados.</li>
+          <li><strong>Conscientização & Governança:</strong> Elaboração de treinamentos internos e apresentações
+            técnicas sobre infraestrutura, engenharia social e segurança da informação.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="formacao" class="section-container reveal">
+      <div class="section-header">
+        <h2><i class="fas fa-graduation-cap" aria-hidden="true"></i> Trajetória Acadêmica</h2>
+        <div class="line"></div>
       </div>
 
-      <div class="skill-card">
-        <i class="fas fa-code skill-icon"></i>
-        <h3>Sistemas & Automação</h3>
-        <p>Linux, Windows Server, PowerShell, Python, Eletrônica Básica (Arduino/ESP32) para IoT e automações.</p>
-      </div>
-    </div>
-  </section>
+      <article class="education-card current">
+        <div class="card-top">
+          <div class="education-info">
+            <h3>Superior de Tecnologia em Segurança Cibernética</h3>
+            <p class="institution">Faculdade SENAI de Tecnologia — São Caetano do Sul (Cyber & IA)</p>
+            <p class="date">Jan de 2026 – Dez de 2027 (Previsão)</p>
+          </div>
+          <span class="badge-status">Cursando</span>
+        </div>
 
-  <section id="projetos" class="section-container">
-    <div class="section-header">
-      <h2><i class="fas fa-laptop-code"></i> Projetos em Destaque</h2>
-      <div class="line"></div>
-    </div>
+        <ul class="course-details">
+          <li><strong>Sistemas Operacionais & Hardening:</strong> Administração Linux/Windows, gestão de permissões
+            e proteção de servidores.</li>
+          <li><strong>Monitoramento, SIEM & Resposta a Incidentes:</strong> Correlação de logs, triagem de alertas
+            e frameworks NIST e MITRE ATT&CK.</li>
+          <li><strong>Automação & Programação:</strong> Scripts em PowerShell, Bash e Python aplicados à
+            infraestrutura e segurança.</li>
+          <li><strong>Arquitetura Segura & Cloud:</strong> Defesa em profundidade, Zero Trust, IaC e segurança em
+            nuvem (AWS/Azure).</li>
+          <li><strong>Análise de Vulnerabilidades & Pentesting:</strong> Enumeração de ativos, testes em aplicações
+            web e mitigação de riscos.</li>
+          <li><strong>Governança & Conformidade:</strong> Gestão de riscos, documentação técnica e LGPD.</li>
+        </ul>
+      </article>
 
-    <div class="projects-grid">
+      <article class="education-card">
+        <div class="card-top">
+          <div class="education-info">
+            <h3>Técnico em Redes de Computadores</h3>
+            <p class="institution">Escola SENAI de Informática — São Caetano do Sul</p>
+            <p class="date">Jan de 2024 – Dez de 2025</p>
+          </div>
+          <span class="badge-status badge-completed">Concluído</span>
+        </div>
 
-      <div class="project-card">
-        <div class="project-content">
-          <h3>Data Center On-Premises</h3>
-          <p>Implementação completa de um Data Center corporativo, abrangendo desde a Camada Física (Cabeamento, Racks) até a Camada Lógica (Windows Server, AD, GPO e Virtualização).</p>
-          <div class="tech-tags">
-            <span>Windows Server</span><span>Hyper-V</span><span>AD DS</span>
+        <div class="skills-mini-grid">
+          <div class="skill-group">
+            <h4><i class="fas fa-network-wired" aria-hidden="true"></i> Infra & Redes</h4>
+            <ul>
+              <li>Cisco Switching & Routing (VLANs, OSPF, Subnetting, VLSM)</li>
+              <li>Configuração de Switches e Roteadores corporativos</li>
+              <li>Cabeamento estruturado, crimpagem, Inter-VLAN e análise de tráfego</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h4><i class="fas fa-server" aria-hidden="true"></i> Sistemas & Segurança</h4>
+            <ul>
+              <li>Windows Server, Active Directory (AD DS), DNS, DHCP e GPO</li>
+              <li>Administração Linux via CLI e serviços de rede</li>
+              <li>Firewalls (FortiGate/pfSense) e virtualização de servidores</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h4><i class="fas fa-cloud" aria-hidden="true"></i> Cloud Computing</h4>
+            <ul>
+              <li>AWS Academy: EC2, VPC, Security Groups, IAM e S3</li>
+              <li>Arquitetura escalável e fundamentos de alta disponibilidade</li>
+            </ul>
           </div>
         </div>
-        <div class="project-footer">
-          <a href="https://github.com/KOI4884/Infraestrutura-DataCenter-OnPremises" target="_blank"><i class="fab fa-github"></i> Ver Repositório</a>
-        </div>
+      </article>
+    </section>
+
+    <section id="competencias" class="section-container reveal">
+      <div class="section-header">
+        <h2><i class="fas fa-layer-group" aria-hidden="true"></i> Stack & Competências</h2>
+        <div class="line"></div>
       </div>
 
-      <div class="project-card">
-        <div class="project-content">
-          <h3>Arquitetura Zero Trust</h3>
-          <p>Simulação avançada de segmentação de rede baseada no modelo "Nunca confie, sempre verifique". ACLs rigorosas e isolamento de zonas críticas contra movimentação lateral.</p>
-          <div class="tech-tags">
-            <span>Cisco Packet Tracer</span><span>Firewalling</span><span>VLAN</span>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <i class="fas fa-server skill-icon" aria-hidden="true"></i>
+          <h3>Sistemas & Virtualização</h3>
+          <p>Windows Server, Active Directory (AD DS), GPO, DNS/DHCP, Linux (CLI), Hyper-V, Proxmox VE, Docker e
+            rotinas de backup.</p>
+        </div>
+
+        <div class="skill-card">
+          <i class="fas fa-network-wired skill-icon" aria-hidden="true"></i>
+          <h3>Redes & Observabilidade</h3>
+          <p>TCP/IP, Subnetting, VLANs, OSPF, Switches Cisco, MikroTik, VPN (IPsec/WireGuard/Tailscale), Zabbix,
+            Grafana e SNMP.</p>
+        </div>
+
+        <div class="skill-card">
+          <i class="fas fa-shield-halved skill-icon" aria-hidden="true"></i>
+          <h3>Segurança & Blue Team</h3>
+          <p>Firewalls (FortiGate, pfSense, OPNsense), Hardening, Zero Trust, Gestão de Vulnerabilidades, análise de
+            logs, NIST e MITRE ATT&CK.</p>
+        </div>
+
+        <div class="skill-card">
+          <i class="fas fa-cloud skill-icon" aria-hidden="true"></i>
+          <h3>Cloud & Automação</h3>
+          <p>AWS (EC2, VPC, ECS Fargate, ALB, IAM, DynamoDB), fundamentos de Azure, Terraform (IaC), PowerShell, Bash,
+            Python e Git.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="section-container reveal">
+      <div class="section-header">
+        <h2><i class="fas fa-laptop-code" aria-hidden="true"></i> Projetos & Laboratórios</h2>
+        <div class="line"></div>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-content">
+            <h3>Homelab Corporativo (Proxmox VE)</h3>
+            <p>Servidor dedicado (Intel Xeon) operando ambiente virtualizado com containers Docker, NAS com backup
+              RAID 1, DNS filtering (Pi-hole), proxy reverso, túneis VPN (Tailscale/WireGuard), firewall OPNsense e
+              monitoramento via Zabbix.</p>
+            <div class="tech-tags">
+              <span>Proxmox VE</span><span>Docker</span><span>Zabbix</span><span>OPNsense</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-status"><i class="fas fa-flask" aria-hidden="true"></i> Ambiente Ativo (Infraestrutura
+              Própria)</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-content">
+            <h3>DSPI — Matriz & Filial Resiliente</h3>
+            <p>Arquitetura corporativa Matriz/Filial no SENAI com Firewall FortiGate 40F, VPN Site-to-Site, redundância
+              de links (Fibra + Rádio) via MikroTik com OSPF, segmentação de VLANs em switches Cisco Catalyst e
+              monitoramento em tempo real.</p>
+            <div class="tech-tags">
+              <span>FortiGate</span><span>OSPF</span><span>Cisco VLAN</span><span>VPN IPsec</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-status"><i class="fas fa-network-wired" aria-hidden="true"></i> Projeto Integrador
+              SENAI</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-content">
+            <h3>Data Center On-Premises</h3>
+            <p>Implementação ponta a ponta de um Data Center corporativo, cobrindo desde a camada física (cabeamento
+              estruturado e racks) até a camada lógica com Windows Server, Active Directory, GPOs e virtualização.</p>
+            <div class="tech-tags">
+              <span>Windows Server</span><span>Hyper-V</span><span>AD DS</span><span>GPO</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/KOI4884/Infraestrutura-DataCenter-OnPremises" target="_blank"
+              rel="noopener noreferrer">
+              <i class="fab fa-github" aria-hidden="true"></i> Ver Repositório
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-content">
+            <h3>CloudLab — CyberBank (AWS)</h3>
+            <p>Provisionamento de arquitetura escalável em nuvem na AWS utilizando Infraestrutura como Código (IaC),
+              containers serverless, balanceamento de carga, banco NoSQL e observabilidade centralizada.</p>
+            <div class="tech-tags">
+              <span>AWS</span><span>Terraform</span><span>ECS Fargate</span><span>CloudWatch</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-status"><i class="fas fa-cloud" aria-hidden="true"></i> Arquitetura Cloud &
+              IaC</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-content">
+            <h3>NuvemPay — Arquitetura & Pentest</h3>
+            <p>Desenvolvimento e auditoria de segurança de simulador de pagamentos Pix, aplicando testes de invasão,
+              análise de vulnerabilidades web, mitigação de riscos e relatório técnico executivo.</p>
+            <div class="tech-tags">
+              <span>AppSec</span><span>Pentest</span><span>OWASP</span><span>Relatório Técnico</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <span class="project-status"><i class="fas fa-shield-halved" aria-hidden="true"></i> Projeto Interdisciplinar
+              SENAI</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-content">
+            <h3>IoT & Acessibilidade</h3>
+            <p>Sistema de automação residencial inclusiva integrando sensores e microcontroladores para converter
+              alertas sonoros em sinais visuais em tempo real.</p>
+            <div class="tech-tags">
+              <span>C++</span><span>ESP32</span><span>Arduino</span><span>IoT</span>
+            </div>
+          </div>
+          <div class="project-footer">
+            <a href="https://github.com/KOI4884/Projeto-Casa" target="_blank" rel="noopener noreferrer">
+              <i class="fab fa-github" aria-hidden="true"></i> Ver Repositório
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="section-cta">
+        <a href="https://github.com/KOI4884?tab=repositories" target="_blank" rel="noopener noreferrer"
+          class="btn btn-outline">
+          <i class="fab fa-github" aria-hidden="true"></i> Explorar todos os repositórios no GitHub
+        </a>
+      </div>
+    </section>
+
+    <section id="badges" class="section-container reveal">
+      <div class="section-header">
+        <h2><i class="fas fa-medal" aria-hidden="true"></i> Certificações & Credenciais Verificáveis</h2>
+        <div class="line"></div>
+      </div>
+
+      <div class="badges-wrapper">
+
+        <div class="badge-group">
+          <h3 class="badge-title">Fortinet Network Security</h3>
+          <div class="badge-grid">
+            <a href="https://www.credly.com/badges/370f73ed-2acd-4f69-8fb9-c158fe9c4885/public_url" target="_blank"
+              rel="noopener noreferrer" class="badge-item">
+              <img src="https://images.credly.com/size/340x340/images/20082fc1-94af-4773-9df0-28856b566748/image.png"
+                alt="Badge Fortinet Certified Associate Cybersecurity" width="80" height="80" loading="lazy" />
+              <span>Fortinet Certified Associate</span>
+            </a>
+            <a href="https://www.credly.com/badges/589dff36-82ee-4bf1-a014-f2dd5854188a/public_url" target="_blank"
+              rel="noopener noreferrer" class="badge-item">
+              <img src="https://images.credly.com/size/340x340/images/92f41b16-a144-41e5-a5ab-f853faaf0939/blob"
+                alt="Badge Fortinet FortiGate 7.6 Operator" width="80" height="80" loading="lazy" />
+              <span>FortiGate 7.6 Operator</span>
+            </a>
+            <!-- Dica: adicione aqui o badge Fortinet NSE 3 copiando a URL pública e a imagem direto do seu Credly -->
           </div>
         </div>
-        <div class="project-footer">
-          <a href="#" target="_blank"><i class="fab fa-github"></i> Ver Detalhes</a>
-        </div>
-      </div>
 
-      <div class="project-card">
-        <div class="project-content">
-          <h3>Observabilidade (NOC)</h3>
-          <p>Arquitetura de monitoramento proativo para Alta Disponibilidade. Dashboards em Grafana consumindo dados do Zabbix para análise de tráfego e detecção de anomalias.</p>
-          <div class="tech-tags">
-            <span>Zabbix</span><span>Grafana</span><span>SNMP</span>
+        <div class="badge-group">
+          <h3 class="badge-title">AWS Academy Cloud</h3>
+          <div class="badge-grid">
+            <a href="https://www.credly.com/badges/197cfad6-7f0f-4dfd-bf8c-1f634d6c8211/public_url" target="_blank"
+              rel="noopener noreferrer" class="badge-item">
+              <img src="https://images.credly.com/size/340x340/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob"
+                alt="Badge AWS Academy Cloud Foundations" width="80" height="80" loading="lazy" />
+              <span>Cloud Foundations</span>
+            </a>
+            <a href="https://www.credly.com/badges/7eadc2c9-a969-4764-92ed-4e907daad5f5/public_url" target="_blank"
+              rel="noopener noreferrer" class="badge-item">
+              <img src="https://images.credly.com/size/340x340/images/7f7ea828-a10d-44f8-8baa-58a9c1af7671/blob"
+                alt="Badge AWS Academy Cloud Security Foundations" width="80" height="80" loading="lazy" />
+              <span>Cloud Security</span>
+            </a>
+            <a href="https://www.credly.com/badges/93c4f69d-c4d6-4c24-8db6-873977acedf8/public_url" target="_blank"
+              rel="noopener noreferrer" class="badge-item">
+              <img src="https://images.credly.com/size/340x340/images/bb3211c0-a562-44ec-a8b5-df54deb0e5e9/blob"
+                alt="Badge AWS Academy Cloud Developing" width="80" height="80" loading="lazy" />
+              <span>Cloud Developing</span>
+            </a>
           </div>
         </div>
-        <div class="project-footer">
-          <a href="#" target="_blank"><i class="fab fa-github"></i> Ver Dashboards</a>
-        </div>
-      </div>
 
-      <div class="project-card">
-        <div class="project-content">
-          <h3>Hardening Windows Server</h3>
-          <p>Implementação de domínio focada em Segurança. GPOs para restrição de acesso (Princípio do Menor Privilégio), auditoria de logs e hardening do SO contra explorações comuns.</p>
-          <div class="tech-tags">
-            <span>PowerShell</span><span>GPO</span><span>SecOps</span>
+        <div class="badge-group">
+          <h3 class="badge-title">Cisco Networking Academy</h3>
+          <div class="badge-grid">
+            <a href="https://www.credly.com/badges/e769e815-1a68-4d82-807b-38dd6fd24f04/public_url" target="_blank"
+              rel="noopener noreferrer" class="badge-item">
+              <img src="https://images.credly.com/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png"
+                alt="Badge Cisco CCNA Switching, Routing and Wireless Essentials" width="80" height="80"
+                loading="lazy" />
+              <span>CCNA SRWE</span>
+            </a>
+            <a href="https://www.credly.com/badges/a87bef39-8305-433b-9ad5-ff6b55deece4/public_url" target="_blank"
+              rel="noopener noreferrer" class="badge-item">
+              <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png"
+                alt="Badge Cisco Introduction to Cybersecurity" width="80" height="80" loading="lazy" />
+              <span>Intro to Cybersecurity</span>
+            </a>
+            <a href="https://www.credly.com/badges/3e1e22db-9251-4b68-8984-27dce5823aae/public_url" target="_blank"
+              rel="noopener noreferrer" class="badge-item">
+              <img src="https://images.credly.com/size/340x340/images/dcdf1a3c-2594-4f4c-a33a-050b4bca58b5/image.png"
+                alt="Badge Cisco Operating Systems Basics" width="80" height="80" loading="lazy" />
+              <span>Operating Systems</span>
+            </a>
           </div>
         </div>
-        <div class="project-footer">
-          <a href="#" target="_blank"><i class="fab fa-github"></i> Ver Scripts</a>
-        </div>
+
       </div>
 
-      <div class="project-card">
-        <div class="project-content">
-          <h3>IoT & Acessibilidade</h3>
-          <p>Sistema de automação residencial inclusiva. Integração de sensores e microcontroladores para converter alertas sonoros em sinais visuais, garantindo acessibilidade.</p>
-          <div class="tech-tags">
-            <span>Arduino (C++)</span><span>ESP32</span><span>Eletrônica</span>
-          </div>
-        </div>
-        <div class="project-footer">
-          <a href="https://github.com/KOI4884/Projeto-Casa" target="_blank"><i class="fab fa-github"></i> Ver Código</a>
-        </div>
+      <div class="section-cta">
+        <a href="https://www.credly.com/users/joaogustavodasilva/badges/credly" target="_blank"
+          rel="noopener noreferrer" class="btn btn-primary">
+          <i class="fas fa-external-link-alt" aria-hidden="true"></i> Validar todas as credenciais no Credly
+        </a>
       </div>
-
-    </div>
-  </section>
-
-  <section id="badges" class="section-container">
-    <div class="section-header">
-      <h2><i class="fas fa-medal"></i> Certificações Oficiais</h2>
-      <div class="line"></div>
-    </div>
-
-    <div class="badges-wrapper">
-
-      <div class="badge-group">
-        <h3 class="badge-title">Fortinet Network Security</h3>
-        <div class="badge-grid">
-          <a href="https://www.credly.com/badges/370f73ed-2acd-4f69-8fb9-c158fe9c4885/public_url" target="_blank" class="badge-item">
-            <img src="https://images.credly.com/size/340x340/images/20082fc1-94af-4773-9df0-28856b566748/image.png" alt="Associate Cybersecurity"/>
-            <span>Associate</span>
-          </a>
-          <a href="https://www.credly.com/badges/589dff36-82ee-4bf1-a014-f2dd5854188a/public_url" target="_blank" class="badge-item">
-            <img src="https://images.credly.com/size/340x340/images/92f41b16-a144-41e5-a5ab-f853faaf0939/blob" alt="FortiGate Operator"/>
-            <span>Operator</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="badge-group">
-        <h3 class="badge-title">AWS Cloud</h3>
-        <div class="badge-grid">
-          <a href="https://www.credly.com/badges/197cfad6-7f0f-4dfd-bf8c-1f634d6c8211/public_url" target="_blank" class="badge-item">
-            <img src="https://images.credly.com/size/340x340/images/e3541a0c-dd4a-4820-8052-5001006efc85/blob" alt="Cloud Foundations"/>
-            <span>Foundations</span>
-          </a>
-          <a href="https://www.credly.com/badges/7eadc2c9-a969-4764-92ed-4e907daad5f5/public_url" target="_blank" class="badge-item">
-            <img src="https://images.credly.com/size/340x340/images/7f7ea828-a10d-44f8-8baa-58a9c1af7671/blob" alt="Security Foundations"/>
-            <span>Security</span>
-          </a>
-          <a href="https://www.credly.com/badges/93c4f69d-c4d6-4c24-8db6-873977acedf8/public_url" target="_blank" class="badge-item">
-            <img src="https://images.credly.com/size/340x340/images/bb3211c0-a562-44ec-a8b5-df54deb0e5e9/blob" alt="Developing"/>
-            <span>Developing</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="badge-group cisco-group">
-        <h3 class="badge-title">Cisco Networking Academy</h3>
-        <div class="badge-grid">
-          <a href="https://www.credly.com/badges/e769e815-1a68-4d82-807b-38dd6fd24f04/public_url" target="_blank" class="badge-item">
-            <img src="https://images.credly.com/images/f4ccdba9-dd65-4349-baad-8f05df116443/CCNASRWE__1_.png" alt="CCNA SRWE"/>
-            <span>CCNA SRWE</span>
-          </a>
-          <a href="https://www.credly.com/badges/3e1e22db-9251-4b68-8984-27dce5823aae" target="_blank" class="badge-item">
-            <img src="https://images.credly.com/size/340x340/images/dcdf1a3c-2594-4f4c-a33a-050b4bca58b5/image.png" alt="OS Basics"/>
-            <span>OS Basics</span>
-          </a>
-          <a href="https://www.credly.com/badges/a87bef39-8305-433b-9ad5-ff6b55deece4/public_url" target="_blank" class="badge-item">
-            <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" alt="Intro Cybersecurity"/>
-            <span>Cybersecurity</span>
-          </a>
-          <a href="https://www.credly.com/badges/f76a710f-bf42-4960-b40d-1879f8b3236b/public_url" target="_blank" class="badge-item">
-            <img src="https://images.credly.com/size/110x110/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/Intro2IoT.png" alt="Intro IoT"/>
-            <span>IoT</span>
-          </a>
-          <a href="#" class="badge-item">
-            <img src="https://images.credly.com/size/110x110/images/fce226c2-0f13-4e17-b60c-24fa6ffd88cb/Intro2IoT.png" alt="Intro Modern AI"/>
-            <span>Modern AI</span>
-          </a>
-          <a href="#" class="badge-item">
-            <img src="https://images.credly.com/size/110x110/images/e2d12302-10f9-40d4-8ff1-066a7008b61d/blob" alt="Hardware Basics"/>
-            <span>Hardware</span>
-          </a>
-        </div>
-      </div>
-
-    </div>
-  </section>
+    </section>
+  </main>
 
   <footer>
     <div class="footer-content">
       <div class="social-links">
-        <a href="https://www.linkedin.com/in/joaogustavodasilva/" target="_blank"><i class="fab fa-linkedin"></i></a>
-        <a href="https://github.com/KOI4884" target="_blank"><i class="fab fa-github"></i></a>
-        <a href="mailto:joaogustavo.cyber@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/joaogustavodasilva/" target="_blank" rel="noopener noreferrer"
+          aria-label="LinkedIn de João Gustavo">
+          <i class="fab fa-linkedin" aria-hidden="true"></i>
+        </a>
+        <a href="https://github.com/KOI4884" target="_blank" rel="noopener noreferrer"
+          aria-label="GitHub de João Gustavo">
+          <i class="fab fa-github" aria-hidden="true"></i>
+        </a>
+        <a href="https://www.credly.com/users/joaogustavodasilva/badges/credly" target="_blank"
+          rel="noopener noreferrer" aria-label="Certificações no Credly">
+          <i class="fas fa-certificate" aria-hidden="true"></i>
+        </a>
+        <a href="mailto:joaogustavo.cyber@gmail.com" aria-label="Enviar e-mail para João Gustavo">
+          <i class="fas fa-envelope" aria-hidden="true"></i>
+        </a>
       </div>
-      <p>© 2026 João Gustavo. Blue Team Mindset.</p>
+      <p>© 2026 João Gustavo da Silva • Infraestrutura, Sysadmin & Blue Team.</p>
     </div>
   </footer>
 
   <script src="script.js"></script>
 </body>
+
 </html>
